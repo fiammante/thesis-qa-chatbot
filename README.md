@@ -20,7 +20,7 @@ bibliography ↔ CSV ↔ in-text citations   ├─► dense passage index (embe
                                                  ▼
                          local LLM ─► answer with [source § section] citations
 ```
-
+![Sample GUI](images/QAScreen.png)
 ## Features
 
 - **Thesis-first answers.** Context is taken from the thesis, with your key chapter ranked first. Cited papers are added only when the selected thesis passage cites them. Two other scopes are available: thesis only, or the whole corpus.
