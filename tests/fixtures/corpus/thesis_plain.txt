@@ -1,0 +1,153 @@
+Title
+
+Question answering over a thesis and its references
+
+Author
+
+Sample, C.
+
+Publication date
+
+2024
+
+Table of Contents
+
+DECLARATION(#declaration)
+
+ABSTRACT(#abstract)
+
+ABBREVIATIONS(#abbreviations)
+
+ACKNOWLEDGEMENTS(#acknowledgements)
+
+1. Introduction(#introduction)
+
+1.1. Background(#background)
+
+1.1.1. Retrieval-augmented generation(#rag)
+
+1.1.2. Small collections(#small)
+
+2. Question-Indexed Retrieval: Design and Rationale.(#design)
+
+2.1. Introduction(#intro2)
+
+2.2. Methods(#methods2)
+
+2.2.1. Collections(#collections)
+
+2.3. Results(#results2)
+
+3. Evaluation of Hybrid Retrieval on Theses(#eval)
+
+3.1. Introduction(#intro3)
+
+3.2. Results(#results3)
+
+4. Discussion(#discussion)
+
+APPENDICES(#appendices)
+
+Declaration
+
+This thesis is the candidate's own work and has not been submitted for another degree. This thesis is the candidate's own work and has not been submitted for another degree. 
+
+Abstract
+
+Background
+
+Theses and their references are long documents that readers query with precise questions. Theses and their references are long documents that readers query with precise questions. Theses and their references are long documents that readers query with precise questions.
+
+Methods
+
+Passages were cut along headings and indexed with generated questions, BM25 and embeddings. Passages were cut along headings and indexed with generated questions, BM25 and embeddings. Passages were cut along headings and indexed with generated questions, BM25 and embeddings.
+
+Results
+
+Question-indexed hybrid retrieval found the gold passage more often than dense retrieval alone. Question-indexed hybrid retrieval found the gold passage more often than dense retrieval alone. Question-indexed hybrid retrieval found the gold passage more often than dense retrieval alone.
+
+Conclusion
+
+Indexing generated questions is a cheap way to improve retrieval on small collections. Indexing generated questions is a cheap way to improve retrieval on small collections. Indexing generated questions is a cheap way to improve retrieval on small collections.
+
+Abbreviations
+
+RAG
+
+Retrieval-augmented generation
+
+BM25
+
+Best matching 25
+
+RRF
+
+Reciprocal rank fusion
+
+Acknowledgements
+
+I thank my supervisors and the members of the laboratory for their help and patience. I thank my supervisors and the members of the laboratory for their help and patience. I thank my supervisors and the members of the laboratory for their help and patience.
+
+1. Introduction
+
+This chapter introduces retrieval-augmented generation and the specific problems of small collections. This chapter introduces retrieval-augmented generation and the specific problems of small collections. This chapter introduces retrieval-augmented generation and the specific problems of small collections.
+
+1.1. Background
+
+Readers of a thesis ask precise questions about methods, numbers and conclusions. Readers of a thesis ask precise questions about methods, numbers and conclusions. Readers of a thesis ask precise questions about methods, numbers and conclusions.
+
+1.1.1. Retrieval-augmented generation
+
+A retriever selects passages and a language model writes an answer grounded in them. A retriever selects passages and a language model writes an answer grounded in them. A retriever selects passages and a language model writes an answer grounded in them.
+
+1.1.2. Small collections
+
+A thesis with its references holds a few thousand passages, so exhaustive search is cheap. A thesis with its references holds a few thousand passages, so exhaustive search is cheap. A thesis with its references holds a few thousand passages, so exhaustive search is cheap.
+
+2. Question-Indexed Retrieval: Design and Rationale.
+
+This chapter describes the question index and why question-to-question matching helps. This chapter describes the question index and why question-to-question matching helps. This chapter describes the question index and why question-to-question matching helps.
+
+2.1. Introduction
+
+Generated questions share the form, length and vocabulary of user questions. Generated questions share the form, length and vocabulary of user questions. Generated questions share the form, length and vocabulary of user questions.
+
+2.2. Methods
+
+Questions were generated for every passage by a local language model and checked for grounding. Questions were generated for every passage by a local language model and checked for grounding. Questions were generated for every passage by a local language model and checked for grounding.
+
+2.2.1. Collections
+
+The collections were assembled from five theses defended between 2015 and
+
+2019. Each thesis was converted to Markdown and cut along its headings into passages of 800 to 1500 characters.
+
+2.3. Results
+
+The question index alone found the gold passage first for most short factual questions. The question index alone found the gold passage first for most short factual questions. The question index alone found the gold passage first for most short factual questions.
+
+1. Summary measures of retrieval quality per collection
+
+Hit at one, hit at five and mean reciprocal rank were computed for each collection separately. Hit at one, hit at five and mean reciprocal rank were computed for each collection separately.
+
+3. Evaluation of Hybrid Retrieval on Theses
+
+This chapter compares single retrievers with their fusion. This chapter compares single retrievers with their fusion. This chapter compares single retrievers with their fusion.
+
+3.1. Introduction
+
+Fusion combines rankings without calibrating their scores. Fusion combines rankings without calibrating their scores. Fusion combines rankings without calibrating their scores.
+
+3.2. Results
+
+Fusion of three rankers gave the best hit at five on every collection. Fusion of three rankers gave the best hit at five on every collection. Fusion of three rankers gave the best hit at five on every collection.
+
+4. Discussion
+
+Question indexing and rank fusion are complementary and inexpensive. Question indexing and rank fusion are complementary and inexpensive. Question indexing and rank fusion are complementary and inexpensive.
+
+Appendices
+
+A. Ethics approval
+
+Not applicable.

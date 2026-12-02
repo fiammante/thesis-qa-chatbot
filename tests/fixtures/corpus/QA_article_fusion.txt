@@ -1,0 +1,38 @@
+Question: What hit@5 did reciprocal rank fusion reach with 36 candidates per ranker in the comparison of fusion on small collections?
+Answer: With 36 candidates per ranker, reciprocal rank fusion reached a hit@5 of 0.91 (95% CI 0.87 to 0.94).
+
+Question: What hit@5 did the dense retriever alone reach with 36 candidates per ranker?
+Answer: The dense retriever alone reached a hit@5 of 0.78 (95% CI 0.73 to 0.82).
+
+Question: What hit@5 did reciprocal rank fusion reach with 36 candidates per ranker on small collections?
+Answer: Reciprocal rank fusion reached a hit@5 of 0.91 (95% CI 0.87 to 0.94) with 36 candidates per ranker.
+
+Question: What hit@5 did BM25 alone reach with 36 candidates per ranker?
+Answer: BM25 alone reached a hit@5 of 0.71 (95% CI 0.66 to 0.76).
+
+Question: How does reciprocal rank fusion score each passage?
+Answer: Reciprocal rank fusion scores each passage by the sum of 1/(k + rank) over rankers, with k = 60.
+
+Question: How were confidence intervals obtained in the comparison of rank fusion on small collections?
+Answer: Confidence intervals were obtained by bootstrap with 2000 resamples.
+
+Question: Why were results reported separately for each candidate depth?
+Answer: Significant heterogeneity at 6 and 12 candidates per ranker led to reporting results separately for each candidate depth.
+
+Question: What effect did adding the question index as a third ranker have on hit@1?
+Answer: Adding the question index as a third ranker raised hit@1 from 0.62 to 0.70.
+
+Question: What is one limitation regarding the test questions in the comparison of rank fusion?
+Answer: The test questions were written by experts familiar with the collections.
+
+Question: What does Figure 1 show in the comparison of rank fusion?
+Answer: Fig 1 shows the flow of collections and questions.
+
+Question: What do lexical retrievers such as BM25 match?
+Answer: Lexical retrievers such as BM25 match exact terms but miss paraphrases.
+
+Question: What is the main source of errors on small collections in retrieval-augmented generation?
+Answer: On small collections the retriever is the main source of errors in retrieval-augmented generation.
+
+Question: How many collections were included in the comparison of rank fusion?
+Answer: Twelve collections with a total of 1240 test questions were included.

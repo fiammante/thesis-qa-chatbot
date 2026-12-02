@@ -1,0 +1,77 @@
+OPEN ACCESS
+
+Citation: Example A, Sample B (2021) Reciprocal Rank Fusion for Hybrid Retrieval on Small Collections. Journal of Synthetic Examples 3(2): e0001.
+
+RESEARCH ARTICLE
+
+Reciprocal Rank Fusion for Hybrid Retrieval on Small Collections: A Systematic Comparison
+
+Alice Example, Bob Sample
+
+Abstract
+
+Background
+
+Small document collections such as a thesis and its references are often searched with a single dense retriever, although lexical and dense retrievers fail on different questions.
+
+Aim
+
+To compare reciprocal rank fusion with single retrievers on small collections, considering the number of candidates per ranker.
+
+Methods
+
+A systematic comparison was performed on 12 collections of 300 to 9000 passages. Rankers were BM25, a dense passage retriever and a question index. Fusion used reciprocal rank fusion with k = 60.
+
+Results
+
+With 36 candidates per ranker, reciprocal rank fusion reached a hit@5 of 0.91 (95% CI 0.87 to 0.94), against 0.78 (95% CI 0.73 to 0.82) for the dense retriever alone. With 6 candidates per ranker the gain was small (hit@5 0.81 versus 0.78).
+
+Conclusion
+
+Rank fusion improves retrieval on small collections when each ranker contributes at least 30 candidates.
+
+Introduction
+
+Retrieval-augmented generation answers questions from retrieved passages. On small collections the retriever is the main source of errors, because a missed passage cannot be recovered by the generator.
+
+Dense retrievers match meaning but miss rare terms, abbreviations and numbers. Lexical retrievers such as BM25 match exact terms but miss paraphrases. Prior to rank fusion, most small systems used a single dense retriever, with lower recall on technical vocabulary.
+
+Methods
+
+We conducted a systematic comparison on 12 collections. Each collection had a set of 50 to 150 test questions written by domain experts.
+
+Data sources and collections
+
+Collections were theses, technical manuals and review articles, between 300 and 9000 passages each. Passages were cut along headings with a target of 800 to 1500 characters. Test questions were written before any system was run, and their gold passages were marked by two annotators.
+
+Retrievers and fusion
+
+Three rankers were compared: BM25 over passage text, a dense retriever with a 768-dimension embedding model, and a question index built from generated questions. Reciprocal rank fusion scores each passage by the sum of 1/(k + rank) over rankers, with k = 60.
+
+Statistical methods
+
+Hit@1, hit@5 and mean reciprocal rank were computed per collection and pooled with a random effects model. Confidence intervals were obtained by bootstrap with 2000 resamples. Significant heterogeneity at 6 and 12 candidates per ranker led us to report results separately for each candidate depth.
+
+Results
+
+Twelve collections with a total of 1240 test questions were included. Fig 1. Flow of collections and questions.
+
+With 36 candidates per ranker, reciprocal rank fusion reached a hit@5 of 0.91 (95% CI 0.87 to 0.94), against 0.78 (95% CI 0.73 to 0.82) for the dense retriever alone and 0.71 (95% CI 0.66 to 0.76) for BM25 alone. Mean reciprocal rank was 0.74 for fusion and 0.61 for the dense retriever.
+
+With 6 candidates per ranker the gain was small: hit@5 was 0.81 for fusion versus 0.78 for the dense retriever. Adding the question index as a third ranker raised hit@1 from 0.62 to 0.70.
+
+Discussion
+
+This comparison shows that fusion helps most when each ranker returns enough candidates, because passages found by only one ranker need room to enter the fused list. The question index helped most for short factual questions, whose wording resembles the generated questions.
+
+One limitation is that test questions were written by experts familiar with the collections. Another limitation is that all collections were in English, so the results may not hold for other languages.
+
+Conclusion
+
+Reciprocal rank fusion of BM25, a dense retriever and a question index improves retrieval on small collections, provided each ranker contributes at least 30 candidates.
+
+Author Contributions
+
+Conceptualization: AE BS.
+
+Writing - original draft: AE.
