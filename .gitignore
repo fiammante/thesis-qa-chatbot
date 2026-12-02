@@ -1,0 +1,21 @@
+# environment and generated data
+.env
+.venv/
+data/
+logs/
+eval/heldout_qa_ids.txt
+eval/testset_generated.jsonl
+eval/answers_*.jsonl
+eval/results.md
+# your documents: never commit them by accident
+thesis/
+corpus/
+references/
+examples/sample_thesis/references/
+examples/sample_thesis/corpus/
+# python
+__pycache__/
+*.egg-info/
+.pytest_cache/
+build/
+dist/

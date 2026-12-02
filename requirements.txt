@@ -1,0 +1,12 @@
+# Same as `pip install -e ".[ui,dev]"`; system dependencies: pandoc, Ollama
+numpy>=1.26
+requests>=2.31
+pypdf>=4.0
+streamlit>=1.36
+pandas>=2.0
+python-docx>=1.1
+pytest>=8
+# recommended: better PDF → Markdown (headings, tables)
+# pymupdf4llm>=0.0.17
+# optional: cross-encoder re-ranking (CPU)
+# sentence-transformers>=3.0

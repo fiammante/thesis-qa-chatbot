@@ -1,0 +1,7 @@
+[server]
+port = 8602
+headless = true
+address = "127.0.0.1"   # local only; see TUTORIAL.md before exposing it
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,4 @@
+// Questions written by the thesis author (the most valuable test set). One JSON object per line;
+// lines starting with // are ignored. gold_sections: "doc § section path" as shown by `search --explain`
+// (a parent section also matches its subsections). reference_answer is used by eval-answers.
+// {"id": "a01", "question": "Why are generated questions indexed?", "gold_sections": ["thesis § 3. Question-indexed hybrid retrieval > 3.2 Question index"], "reference_answer": "Because they match user questions in form, length and vocabulary."}
